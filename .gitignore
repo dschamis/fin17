@@ -1,0 +1,25 @@
+# Dependencies & build outputs
+node_modules
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+npm-debug.log*
+
+# macOS & Editor files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Android / Gradle local & build files
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/app/src/main/assets/public/
+*.apk
+*.aab
+*.jks
+*.keystore
